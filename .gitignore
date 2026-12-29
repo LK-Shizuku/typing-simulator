@@ -1,0 +1,16 @@
+# 本地诊断日志和测试产物
+诊断日志.txt
+*.log
+tests/target-result-*.txt
+tests/edge-test-profile/
+tests/*.exe
+
+# .NET 构建中间文件
+bin/
+obj/
+.vs/
+
+# 操作系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
